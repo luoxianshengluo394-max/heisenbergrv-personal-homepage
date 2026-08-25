@@ -64,4 +64,13 @@ export const projects: Project[] = [
     tags: ["STM32", "Power Electronics", "Firmware"],
     href: "https://github.com/luoxianshengluo394-max/seu-2026-provincial-ac-ac-converter",
   },
+  {
+    index: "07",
+    title: "10×20 Tactile Pressure Array",
+    subtitle: "STM32G431 · CAN · Windows Heatmap",
+    description:
+      "STM32G431 驱动的 10×20 电阻式压力阵列，支持 50 Hz CAN 传输、OLED 状态显示和 Windows 热力图上位机。",
+    tags: ["STM32G431", "CAN", "Tactile Sensor"],
+    href: "https://github.com/luoxianshengluo394-max/stm32g431-tactile-pressure-array",
+  },
 ];
