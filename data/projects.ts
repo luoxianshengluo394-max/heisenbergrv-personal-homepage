@@ -73,4 +73,13 @@ export const projects: Project[] = [
     tags: ["STM32G431", "CAN", "Tactile Sensor"],
     href: "https://github.com/luoxianshengluo394-max/stm32g431-tactile-pressure-array",
   },
+  {
+    index: "08",
+    title: "Ubuntu Remote Desktop",
+    subtitle: "Ubuntu 24.04 · X11 · Android",
+    description:
+      "用安卓手机远程操作 Ubuntu 电脑的当前桌面，支持 IPv6 直连、SSH 中继和整句中文输入。",
+    tags: ["TigerVNC", "EasyTier", "AVNC"],
+    href: "https://github.com/luoxianshengluo394-max/ubuntu-android-remote",
+  },
 ];
