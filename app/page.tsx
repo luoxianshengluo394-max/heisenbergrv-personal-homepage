@@ -25,10 +25,7 @@ export default function Home() {
             EMBEDDED SYSTEMS&nbsp;&nbsp;EDGE AI
           </p>
           <h1>你好</h1>
-          <p className="heroLead">
-            入门级嵌入式开发者 关注 Edge AI MCU Firmware Power
-            Electronics 与 Hardware Systems
-          </p>
+          <p className="heroLead">入门嵌入式开发者</p>
           <div className="heroActions">
             <a className="primaryButton" href="#projects">
               查看我的项目 <span aria-hidden="true">↘</span>
@@ -54,7 +51,7 @@ export default function Home() {
         </div>
         <div className="aboutCopy">
           <p>目前在尝试嵌入式开发与软硬件系统整合</p>
-          <p>主要关注单片机 实时控制 电力电子与边缘 AI</p>
+          <p>主要关注单片机 实时控制 新创意</p>
           <div className="focusList">
             <span>MCU Firmware</span>
             <span>Edge AI</span>
